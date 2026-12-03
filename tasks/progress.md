@@ -52,3 +52,9 @@
 - 참고: Edge --window-size 375 캡처는 최소 창 폭 때문에 잘려 보임 → iframe 방식으로 확인해야 정확
 - 참고: GitHub 저장소는 PUBLIC. 과거 커밋 기록에는 휴대폰 번호가 남아 있음
 - Vercel 배포 자체는 사용자가 직접 진행
+
+## 2026-12-03 — 포트폴리오 배포 준비 상태 점검
+- 배포 파일(vercel.json, DEPLOY.md) 이미 준비·push 완료 확인 (main = origin/main)
+- 공개 저장소 민감정보 검사: 키·비밀번호·전화번호·IP 없음
+- vercel.json 문법 OK, index.html 구조 OK, 외부 파일 의존 없음
+- 남은 일: 사용자가 Vercel에서 직접 Import (Root Directory = portfolio)
