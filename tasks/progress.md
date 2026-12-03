@@ -43,3 +43,12 @@
 
 - 2026-12-03: GitHub CLI(gh) v2.106.0 설치 (winget, C:\Program Files\GitHub CLI\gh.exe)
 - 2026-12-03: gh auth login 완료 (github.com, HTTPS, 토큰은 Windows 자격 증명 관리자에 저장)
+
+## 2026-12-03 — 포트폴리오 Vercel 배포 준비
+- `portfolio/vercel.json` 생성 (cleanUrls, 기본 보안 헤더 4종)
+- `portfolio/index.html`: 설명·Open Graph 메타태그, 파비콘 추가 / 휴대폰 번호 버튼 제거 (이메일만 공개). 백업: index.html.bak (git 제외)
+- `portfolio/DEPLOY.md` 생성 (Vercel 배포 순서, Root Directory = portfolio 강조)
+- 확인: vercel.json 문법 OK, '010-' 0건, Edge 헤드리스로 PC 1280px + 실제 375px(iframe) 레이아웃 정상
+- 참고: Edge --window-size 375 캡처는 최소 창 폭 때문에 잘려 보임 → iframe 방식으로 확인해야 정확
+- 참고: GitHub 저장소는 PUBLIC. 과거 커밋 기록에는 휴대폰 번호가 남아 있음
+- Vercel 배포 자체는 사용자가 직접 진행

@@ -74,3 +74,14 @@
 - [ ] 5. `gh repo create --private`로 레포 만들고 push
 - [ ] 6. 확인: `gh repo view`로 private인지 + 올라간 파일 목록 확인
 - [ ] 7. progress.md 기록
+
+## 2026-12-03 — 포트폴리오 Vercel 배포 준비 (배포 버튼은 사용자가 직접)
+
+- [x] 1. `portfolio/vercel.json` 새로 만들기 (깔끔한 주소 + 기본 보안 헤더)
+- [x] 2. `index.html` `<head>`에 검색·공유용 정보 추가 (설명문, 카톡/링크 미리보기용 Open Graph, 파비콘)
+- [x] 3. `portfolio/DEPLOY.md` 새로 만들기 (Vercel 화면에서 누를 순서, Root Directory = `portfolio`)
+- [x] 4. 확인: 로컬 서버로 실제 띄워서 페이지·설정 파일 정상 동작 확인
+- [x] 5. (승인 시) git commit + GitHub push → Vercel이 가져갈 수 있게
+- [x] 6. progress.md 기록
+- 결정: 휴대폰 번호는 페이지에서 제거, 이메일만 공개
+- [ ] (사용자) Vercel에서 Import → Root Directory = `portfolio` → Deploy (안내: `portfolio/DEPLOY.md`)
