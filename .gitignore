@@ -1,0 +1,33 @@
+# ===== 🔒 비밀 정보 (절대 업로드 금지) =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*
+*secret*
+.ssh/
+
+# ===== 🔒 개인정보 문서 (로컬에만 보관) =====
+이력서_*.pdf
+이력서*
+자기소개서*
+
+# ===== 백업·임시 파일 =====
+*.bak
+*.tmp
+~$*
+
+# ===== OS·편집기가 만드는 파일 =====
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# ===== Claude Code 개인 설정 =====
+.claude/settings.local.json
